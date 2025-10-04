@@ -1,0 +1,17 @@
+/* Dark mode colors. */
+:root {
+  --sl-color-accent-low: oklch(88.979% 0.05902 185.51);
+  --sl-color-accent: oklch(90.801% 0.0773 184.76);
+  --sl-color-accent-high: oklch(91.561% 0.08418 184.66);
+}
+
+/* Light mode colors. */
+:root[data-theme="light"] {
+  --sl-color-accent-low: oklch(64.327% 0.10631 177.12);
+  --sl-color-accent: oklch(69.53% 0.12644 175.37);
+  --sl-color-accent-high: oklch(71.372% 0.13267 174.45);
+}
+
+:root[data-theme="dark"] .sidebar a:where([aria-current="page"]) {
+  color: var(--sl-color-bg-nav);
+}
